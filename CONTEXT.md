@@ -227,3 +227,7 @@ L'app Gimaweb (produit, repo D0cm4c/Gimaweb) tourne **en service sur le portable
 
 - Les sessions d'assistance **commitent et poussent elles-mêmes** sur des branches de travail (`vibe/…`) et ouvrent des PRs — pas besoin de demander une validation à chaque étape.
 - La **fusion dans `main` reste manuelle** (faite par le propriétaire depuis GitHub) : la fusion via CLI est bloquée sur ce dépôt.
+
+## 📦 Session ad0050 — libellé du bouton « Visite anonyme » (modale de pointage)
+
+- Demande utilisateur : la mention « (1 €) » est retirée du libellé du bouton `anonVisitBtn` dans la modale de pointage du dashboard (`index.html`). Le tarif reste appliqué en base (visite anonyme = 1 €) — seul l'affichage change. Même changement appliqué dans le produit serveur Gimaweb (`public/index.html`) pour garder maquette et produit synchronisés.
