@@ -42,7 +42,7 @@
     var currentView = 'grid';
 
     var SUB_LABELS = {
-        none: { label: 'Aucun abo', badge: 'badge-sub-none' },
+        none: { label: 'Formation/Atelier', badge: 'badge-sub-none' },
         monthly: { label: 'Abo mensuel · 3 €', badge: 'badge-sub-monthly' },
         yearly: { label: 'Abo annuel · 30 €', badge: 'badge-sub-yearly' }
     };
@@ -184,7 +184,7 @@
     }
 
     function statusBadge(member) {
-        // « Aucun abo » = pas d'inscription dans le temps : ni Active ni Expirée
+        // « Formation/Atelier » (none) = pas d'inscription dans le temps : ni Active ni Expirée
         // (décision EPN oct. 2026) — badge neutre « Sans abo ».
         if ((member.subscription || 'none') === 'none') {
             return '<span class="badge badge-sub-none">Inactif</span>';
@@ -506,7 +506,7 @@
         document.getElementById('socialStatus').value = member && member.social_status ? member.social_status : '';
         document.getElementById('startDate').value = member ? (member.start_date || '') : new Date().toISOString().slice(0, 10);
         document.getElementById('endDate').value = member ? (member.end_date || '') : '';
-        // « Aucun abo » : date de fin neutre (vide) — pas d'inscription dans le temps
+        // « Formation/Atelier » (none) : date de fin neutre (vide) — pas d'inscription dans le temps
         var noneRadio = form.querySelector('input[name="subscription"][value="none"]');
         if (noneRadio && noneRadio.checked) document.getElementById('endDate').value = '';
         modalTitle.textContent = member ? 'Modifier le membre' : 'Ajouter un membre';

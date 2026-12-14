@@ -518,7 +518,7 @@
         var previewBody = document.getElementById('memberPreviewBody');
         var previewFullBtn = document.getElementById('memberPreviewFullBtn');
 
-        var SUB_LABELS = { none: 'Aucun abo', monthly: 'Abo mensuel · 3 €', yearly: 'Abo annuel · 30 €' };
+        var SUB_LABELS = { none: 'Formation/Atelier', monthly: 'Abo mensuel · 3 €', yearly: 'Abo annuel · 30 €' };
 
         function openMemberPreview(memberId) {
             var rows = ADWDatabase.queryAll(

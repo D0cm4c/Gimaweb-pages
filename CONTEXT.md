@@ -231,3 +231,8 @@ L'app Gimaweb (produit, repo D0cm4c/Gimaweb) tourne **en service sur le portable
 ## 📦 Session ad0050 — libellé du bouton « Visite anonyme » (modale de pointage)
 
 - Demande utilisateur : la mention « (1 €) » est retirée du libellé du bouton `anonVisitBtn` dans la modale de pointage du dashboard (`index.html`). Le tarif reste appliqué en base (visite anonyme = 1 €) — seul l'affichage change. Même changement appliqué dans le produit serveur Gimaweb (`public/index.html`) pour garder maquette et produit synchronisés.
+
+## 📦 Session ad0050 (2) — type d'abo « aucun » renommé « Formation/Atelier »
+
+- Demande utilisateur : dans toutes les modales concernées, le type d'abo « Aucun » s'appelle désormais **« Formation/Atelier »** (la valeur en base reste `none`). Touchés : radio de la modale « Modifier/Ajouter le membre » (`membres.html`), libellé `SUB_LABELS.none` (`app.js`, `page-membre.js`, `page-formation.js`). La modale « Renouveler un abo » avec bouton « Enregistrer » n'existe que dans le produit serveur Gimaweb (PR séparée sur D0cm4c/Gimaweb).
+- Bumps cache : `app.js?v=38` (membres.html), `page-membre.js?v=23` (membre.html), `page-formation.js?v=34` (formation.html).
