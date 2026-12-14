@@ -99,7 +99,7 @@
                 var dayLabel = d.toLocaleDateString('fr-BE', { weekday: 'short', day: 'numeric' });
 
                 html += '<tr class="' + (isWeekend ? 'weekend' : '') + (isToday ? ' today' : '') + '">';
-                html += '<td class="day-cell' + (isWeekend ? ' muted' : '') + '">' + (isToday ? '<strong>● </strong>' : '') + esc(dayLabel) + '</td>';
+                html += '<td class="day-cell' + (day % 2 === 0 ? ' alt' : '') + (isWeekend ? ' muted' : '') + '">' + (isToday ? '<strong>● </strong>' : '') + esc(dayLabel) + '</td>';
 
                 rooms.forEach(function (r, ri) {
                     ['AM', 'PM'].forEach(function (slot) {

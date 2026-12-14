@@ -56,7 +56,7 @@
                     if (!res.ok) {
                         alert('Impossible de supprimer « ' + r.name + ' » : ' + res.blocked.length +
                             ' formation(s) y sont attribuée(s) (ex. « ' + res.blocked[0].title + ' »).\n' +
-                            'Réattribue-les depuis la page Salles d’abord.');
+                            'Réattribue-les depuis la page Planning d’abord.');
                         return;
                     }
                     render();

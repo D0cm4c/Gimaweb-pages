@@ -236,3 +236,10 @@ L'app Gimaweb (produit, repo D0cm4c/Gimaweb) tourne **en service sur le portable
 
 - Demande utilisateur : dans toutes les modales concernées, le type d'abo « Aucun » s'appelle désormais **« Formation/Atelier »** (la valeur en base reste `none`). Touchés : radio de la modale « Modifier/Ajouter le membre » (`membres.html`), libellé `SUB_LABELS.none` (`app.js`, `page-membre.js`, `page-formation.js`). La modale « Renouveler un abo » avec bouton « Enregistrer » n'existe que dans le produit serveur Gimaweb (PR séparée sur D0cm4c/Gimaweb).
 - Bumps cache : `app.js?v=38` (membres.html), `page-membre.js?v=23` (membre.html), `page-formation.js?v=34` (formation.html).
+
+## 📦 Session ad0050 (3) — page « Salles » renommée « Planning » + jours en couleur alternée
+
+- Demande utilisateur, 2 points :
+  1. La page `salles.html` s'appelle désormais **« Planning »** (fichier/URL inchangés) : libellé nav sidebar (`layout.js`), `<title>`, topbar `data-title`, références textuelles « page Salles » (`settings.js`, `notifications.js`, `parametres.html`, `page-formations.js`).
+  2. Grille mensuelle : la cellule du jour (`td.day-cell`) **un jour sur deux a un fond violet clair** (`alt` + `--violet-light`) pour distinguer les jours. Côté produit serveur (Gimaweb, grille semaine), c'est l'en-tête `th.day-h` qui alterne rouge/violet (`PR sur D0cm4c/Gimaweb`).
+- Bumps cache via `tools/bump.js` : `layout.js`, `styles.css`, `page-salles.js`, `settings.js`, `notifications.js`, `page-formations.js`.

@@ -272,7 +272,7 @@
                     var attributable = withoutRoom.filter(function (f) { return f.date_count > 0; });
                     if (attributable.length && window.ADWNotifications) {
                         window.ADWNotifications.push('awaiting_validation',
-                            '🏷 ' + attributable.length + ' formation(s) attendent une salle — attribue-les depuis le planning (page Salles) pour bloquer leurs créneaux.',
+                            '🏷 ' + attributable.length + ' formation(s) attendent une salle — attribue-les depuis le planning (page Planning) pour bloquer leurs créneaux.',
                             'warning', { count: attributable.length });
                     }
 
