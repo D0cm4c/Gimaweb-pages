@@ -1982,6 +1982,7 @@ select {
     min-width: 90px;
 }
 .room-planning .day-cell.muted { opacity: 0.55; }
+.room-planning td.day-cell.alt { background: var(--violet-light); color: var(--text); font-weight: 700; } /* un jour sur deux */
 .room-planning td.slot-cell.muted { opacity: 0.55; }
 .room-planning a.slot-busy {
     display: block;
